@@ -2498,3 +2498,21 @@ django.db.utils.IntegrityError: NOT NULL constraint failed: animals_animal.descr
 [WARNING] 2026-11-10 15:38:48,106 django.request: Bad Request: /animals/create/
 [WARNING] 2026-11-10 15:38:48,116 django.request: Bad Request: /animals/create/
 [WARNING] 2026-11-10 15:38:48,127 django.request: Bad Request: /animals/create/
+[INFO] 2026-11-24 17:41:36,981 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2026-11-24 17:41:51,788 apps.core.views: Загрузка прошла успешно
+[WARNING] 2026-11-24 17:41:53,160 django.request: Not Found: /favicon.ico
+[INFO] 2026-11-24 17:42:15,456 apps.core.views: Загрузка прошла успешно
+[WARNING] 2026-11-24 17:42:17,194 django.request: Not Found: /favicon.ico
+[INFO] 2026-11-24 14:49:45,979 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 14:50:04,153 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 14:50:52,745 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 14:52:20,349 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 14:52:22,447 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 14:52:24,434 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 14:55:19,391 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 14:55:32,894 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 14:57:29,541 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 14:57:29,950 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 14:57:32,031 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 14:57:45,515 apps.core.views: Загрузка прошла успешно
+[INFO] 2026-11-24 15:01:29,781 apps.core.views: Загрузка прошла успешно
